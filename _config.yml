@@ -9,7 +9,7 @@
 title                    : "Gan Zhen Hao"
 description              : "" # shown in the sidebar when set; the search/link-preview description lives in _pages/about.md
 seo_name                 : "Zhen Hao Gan" # name order used on papers; used for <title>, link previews, and search metadata
-seo_tagline              : "Robotics PhD Student, University of Michigan"
+seo_tagline              : "Robotics PhD Candidate, University of Michigan"
 url                      : "https://ganzh6880.github.io"
 repository               : "ganzh6880/ganzh6880.github.io"
 
@@ -32,7 +32,7 @@ author:
   avatar_small     : "images/profile_pic2-400.jpg"      # sidebar photo (displayed at most 175px wide)
   name             : "Gan Zhen Hao"
   chinesename      : "颜镇浩"
-  bio              : "Robotics PhD Student @ UMich"
+  bio              : "Robotics PhD Candidate @ UMich"
   phd_start        : "2025-09-01" # first day of PhD year 1; the "first-year"/"second-year" wording in the bio counts from this
   location         : "Ann Arbor, Michigan, USA"
   email            : "ganzh@umich.edu"
