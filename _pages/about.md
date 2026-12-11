@@ -29,7 +29,7 @@ Feel free to reach out via email to connect, collaborate, or chat about robots!
 <div class='news-list' markdown="1">
 - ***2026.12:*** Passed my PhD candidacy exam and am now officially a PhD candidate! Thankful to everyone who has supported me along the way 🎓
 - ***2026.09:*** Released [PhyGS](https://m-and-m-lab.github.io/PhyGS/), a physically grounded scene-generation framework, and [ForageBench](https://m-and-m-lab.github.io/ForageBench/), a benchmark for interactive object search.
-- ***2026.08:*** Wrapped up an amazing summer at [NASA JPL](https://www.jpl.nasa.gov), working on interaction-aware navigation: spotting movable obstacles with VLMs and pushing through them to find traversable space. Huge thanks to my mentors Erica Tevere and Erik Kramer!
+- ***2026.08:*** Wrapped up an amazing summer at [NASA JPL](https://www.jpl.nasa.gov), working on interaction-grounded traversability: letting robots find out, through physical interaction, whether a movable obstacle can be cleared from their path. Huge thanks to my mentors Erica Tevere and Erik Kramer!
 - ***2026.05:*** Excited to join [NASA Jet Propulsion Laboratory](https://www.jpl.nasa.gov) as a Summer Robotics Intern 2026, working on problems related to embodied AI, robot task learning, and autonomy 🚀
 - ***2025.09:*** Featured in [A\*STAR Graduate Academy’s new series](https://www.linkedin.com/posts/agasingapore_astarforsg-futurescientists-stemcareers-ugcPost-7366723554660319232-oy1s/?utm_source=share&utm_medium=member_desktop&rcm=ACoAACJ36w8B9DRkAIYDopFg8YmJ_MHyHbXk_Gg), reflecting on my research path and experience as part of the A*STAR family. Hopefully it inspires the next generation of roboticists! Big shout-out to my mentor, Michael!
 - ***2025.07:*** Proud to share the team has been selected for [**NVIDIA Academic Grant Program**](https://www.linkedin.com/posts/fanshi-robot_we-are-honored-to-receive-the-%F0%9D%90%8D%F0%9D%90%95%F0%9D%90%88%F0%9D%90%83-activity-7355431811486732288-VQ3f?utm_source=share&utm_medium=member_desktop&rcm=ACoAACJ36w8B9DRkAIYDopFg8YmJ_MHyHbXk_Gg) on "Adaptive Fault-Tolerant Safe Locomotion with Differentiable Simulation", led by [Prof. Shi Fan](https://fanshi14.github.io/me/) (NUS), [Dr. Michael Chuah] (A*STAR)
@@ -51,7 +51,7 @@ Feel free to reach out via email to connect, collaborate, or chat about robots!
 
 Summer Robotics Intern, mentored by Erica Tevere and Erik Kramer
 
-- Interaction-aware navigation: using vision and VLMs to identify movable obstacles and regions that may hide traversable space, then verifying movability through physical interaction and proprioceptive feedback to update local navigation maps.
+- **Interaction-grounded traversability:** estimating whether a movable obstacle can be cleared from the robot's path, starting from a VLM prior on appearance and updating it with proprioceptive force feedback from physical interaction, so the planner can weigh pushing through against detouring around.
 </div>
 </div>
 
